@@ -74,25 +74,25 @@ export const siteConfig: SiteConfig = {
   team: [
     {
       id: "i-nyoman-miarsa",
-      name: "I Nyoman Miarsa",
+      name: "I Nyoman Miarsa SPd,SH,C.Med,CRIP,CLA",
       role: "Pendiri & Advokat (±20 tahun pengalaman)",
       photoUrl: "/images/team/inyomanmiarsa.jpeg",
     },
     {
       id: "i-made-sudarsana",
-      name: "I Made Sudarsana",
+      name: "I Made Sudarsana,SH",
       role: "Advokat",
       photoUrl: "/images/team/lbh.jpeg",
     },
     {
       id: "i-made-alit-ardika",
-      name: "I Made Alit Ardika",
+      name: "I Made Alit Ardika,SH,CLA",
       role: "Advokat",
       photoUrl: "/images/team/lbh.jpeg",
     },
     {
       id: "arius-telambanua",
-      name: "Arius Telambanua",
+      name: "Arius Telambanua,SH",
       role: "Advokat",
       photoUrl: "/images/team/lbh.jpeg",
     },
